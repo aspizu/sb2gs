@@ -1,7 +1,7 @@
 # sb2gs
 
-Decompile Scratch projects into [**goboscript**](https://github.com/aspizu/goboscript) 
-projects automatically.
+Decompile Scratch projects into
+[**goboscript**](https://github.com/aspizu/goboscript) projects automatically.
 
 ### Installation
 
@@ -10,6 +10,9 @@ Use [uv](https://docs.astral.sh/uv) to install sb2gs globally.
 ```bash
 uv tool install git+https://github.com/aspizu/sb2gs
 ```
+
+Or use [nix flakes](https://wiki.nixos.org/wiki/Flakes). This flake provides `packages.${system}.default`.
+You can also run `nix develop github:aspizu/sb2gs#demo` to temporarily install `sb2gs` in a nix shell.
 
 ### Usage
 
